@@ -40,7 +40,3 @@ Here are some ideas to get you started:
 - Python & Machine Learning Mentor & Co-organizer (2018-2021) @ [Rotterdam.ai](https://adasbootcamp.ai/)
 - Data Scientist (2018-2022) @ OrangeNXT, Rotterdam, Netherlands.
 - Software Engineer (2013-2016) @ Wipro Technologies, Hyderabad.
- 
-
-
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=jayachithra.jayachithra)
