@@ -32,11 +32,11 @@ Here are some ideas to get you started:
 
 ### About Me 🚀
 🎓 I'm a Data Scientist & Software Engineer with Master's degree in Computer Science & Engineering (2018). </br>
-👨‍💻 I'm an open source enthusiast & I'm passionate about building cloud applications & Dev/ML-Ops. </br> 
+👨‍💻 I'm an open source enthusiast & I'm passionate about building responsible AI and cloud applications & Dev/ML-Ops. </br> 
 
 
 ### My Experiences 🙌
-- Software Engineer @ Microsoft
+- Forward Deployed Engineer @ Microsoft
 - Python & Machine Learning Mentor & Co-organizer (2018-2021) @ [Rotterdam.ai](https://adasbootcamp.ai/)
 - Data Scientist (2018-2022) @ OrangeNXT, Rotterdam, Netherlands.
 - Software Engineer (2013-2016) @ Wipro Technologies, Hyderabad.
